@@ -1,0 +1,25 @@
+---------------------------------------------------------------------------------------------------------------------
+APP - 1 MOVIES APP
+
+Created a movie browsing website where users can search for movies by title 
+and explore the latest releases displayed as cards. Implemented API integration, 
+API keys, search functionality, and infinite scrolling for a smooth browsing experience.
+
+-----------------------------------------------------------------------------------------------------------------------
+
+APP - 2  NOTES APP 
+
+This project is a secure notes app built using React and Supabase. 
+It includes routing, authentication, global state management, API integration, 
+pagination, CRUD operations, and toast notifications.
+
+-------------------------------------------------------------------------------------------------------------------
+
+APP - 3 SIGN IN AND SIGN UP APP
+
+Created a multi-page web app with user sign-in and sign-up functionality.
+ Implemented authentication, protected navigation, page routing, and 
+ tab-based navigation to manage different pages within the application
+
+
+--------------------------------------------------------------------------------------------------------------------------
